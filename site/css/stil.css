@@ -277,50 +277,17 @@ a{ color:inherit; }
 }
 .buehne__text + .buehne__text{ margin-top:var(--takt-2); }
 
-/* ------------------------------------------------------------
-   Save the Date: Merksatz, Datum, Eckdaten, Anmeldestand.
-   Ersetzt die fruehere Jahreszahl in der Buehne.
-   ------------------------------------------------------------ */
-.merksatz{
-  font-family:'Archivo', system-ui, sans-serif;
-  font-size:clamp(3.2rem, 9.5vw, 6.5rem);
-  font-weight:800; line-height:.9; letter-spacing:-.04em;
-  margin-bottom:var(--takt-3);
-  text-wrap:balance;
+/* Knopf in der Buehne: dort ist der Grund immer dunkel. Doppelte Klasse,
+   weil .knopf weiter unten steht und sonst gewinnt. */
+.buehne__aktion{ margin-top:var(--takt-4); }
+.knopf.knopf--hell{
+  background:var(--text-auf-tief); border-color:var(--text-auf-tief);
+  color:var(--grund-tief);
 }
-.merksatz--leicht{ font-size:clamp(2rem, 5.5vw, 3.4rem); line-height:1.1; }
-
-.datum{
-  font-family:'Archivo', system-ui, sans-serif;
-  font-size:clamp(1.5rem, 3.4vw, 2.4rem);
-  font-weight:700; line-height:1.15; letter-spacing:-.02em;
-  font-variant-numeric:tabular-nums;
-  margin-bottom:var(--takt-3);
-}
-
-.eckdaten{
-  display:flex; flex-wrap:wrap;
-  gap:var(--takt-1) var(--takt-4);
-  margin-bottom:var(--takt-4);
-}
-.eckdaten li{
-  display:flex; align-items:center; gap:.7rem;
-  font-size:clamp(1.05rem, 1.6vw, 1.3rem);
-  color:var(--text-auf-tief);
-}
-
-.status{
-  display:inline-flex; align-items:center; gap:.7rem;
-  border:1px solid color-mix(in srgb, var(--text-auf-tief) 34%, transparent);
-  border-radius:999px; padding:.6rem 1.15rem;
-  font-family:'Archivo', system-ui, sans-serif;
-  font-weight:600; font-size:1.05rem;
-  color:var(--text-auf-tief);
-}
-.status::before{
-  content:''; flex:none;
-  width:.62rem; height:.62rem; border-radius:50%;
-  background:var(--strang-wachstum);
+.knopf.knopf--hell:hover{ background:#FFFFFF; border-color:#FFFFFF; }
+.buehne__hinweis{
+  margin-top:var(--takt-2);
+  font-size:.95rem; color:var(--text-auf-tief-sek); max-width:44ch;
 }
 
 /* ============================================================

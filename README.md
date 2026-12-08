@@ -1,6 +1,6 @@
 # Selbsthilfefestival Hessen — Platzhalterseite
 
-Die Seite für die Zeit **nach** dem Festival am 28.11.2026, bis Termin und Programm für 2027 feststehen.
+Die Seite für die Zeit **nach** dem Festival am 28.11.2026, bis Termin und Programm für 2028 feststehen.
 Veranstalterin: LAG Selbsthilfe Hessen e. V.
 
 Bewusst minimal: Logo, die Jahreszahl, zwei Sätze, Newsletter, Kontakt, Impressum und Datenschutz. Keine Navigation — es gibt nichts zu navigieren.
@@ -11,7 +11,7 @@ Statische Seite, ausgeliefert über nginx im Container. Kein Build-Schritt.
 
 ## Wann diese Seite läuft
 
-Nach dem Festival wird der DNS-Eintrag beziehungsweise der Reverse-Proxy von `selbsthilfefestival-website` auf dieses Image umgestellt. Sobald die Eckdaten für 2027 stehen, geht die Festivalseite mit neuem Inhalt wieder live.
+Nach dem Festival wird der DNS-Eintrag beziehungsweise der Reverse-Proxy von `selbsthilfefestival-website` auf dieses Image umgestellt. Sobald die Eckdaten für 2028 stehen, geht die Festivalseite mit neuem Inhalt wieder live.
 
 **Wichtig:** Impressum und Datenschutz sind hier vollständig enthalten. Eine Seite, die monatelang allein im Netz steht, braucht beides — der Text ist derselbe wie auf der Festivalseite und muss bei Änderungen **in beiden Repos** gepflegt werden.
 
